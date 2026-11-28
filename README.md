@@ -26,7 +26,7 @@ The node can also be used as a tool by n8n AI agents.
 
 ## Compatibility
 
-Tested with n8n 1.x and the `@n8n/node-cli` 0.58 toolchain. Requires Node.js 18 or newer.
+Built with `@n8n/node-cli` 0.58 (n8n nodes API version 1). Requires Node.js 18 or newer.
 
 ## Usage
 
