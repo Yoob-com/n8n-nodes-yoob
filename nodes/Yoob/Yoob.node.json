@@ -1,0 +1,13 @@
+{
+	"node": "n8n-nodes-yoob.yoob",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Utility", "Miscellaneous"],
+	"alias": ["transcribe", "transcription", "speech to text", "text to speech", "tts", "stt", "audio", "voice"],
+	"resources": {
+		"credentialDocumentation": [
+			{ "url": "https://github.com/Yoob-com/n8n-nodes-yoob?tab=readme-ov-file#credentials" }
+		],
+		"primaryDocumentation": [{ "url": "https://github.com/Yoob-com/n8n-nodes-yoob?tab=readme-ov-file" }]
+	}
+}
